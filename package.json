@@ -1,0 +1,16 @@
+{
+  "name": "nano-graph-db",
+  "version": "1.0.0",
+  "description": "Zero-dependency in-memory property graph database, shortest-path traversal engine, and HTTP query server",
+  "main": "src/graph.js",
+  "bin": {
+    "nano-graph-db": "bin/cli.js"
+  },
+  "scripts": {
+    "test": "node --test tests/graph.test.js",
+    "start": "node bin/cli.js"
+  },
+  "keywords": ["graph-db", "property-graph", "bfs", "shortest-path", "zero-dependency"],
+  "author": "gologerke-lgtm",
+  "license": "MIT"
+}
